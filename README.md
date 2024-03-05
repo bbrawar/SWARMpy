@@ -43,5 +43,45 @@ This repository currently provides data on electron density measurements obtaine
    ```
 
 
-**For Other info**
-[https://vires.services/#Data](https://vires.services/#Data)
+**For Other info**</br>
+[https://vires.services/#Data](https://vires.services/#Data) </br>
+[https://vires.services/hapi/](https://vires.services/hapi/)
+
+### Available Datasets
+This section lists the names of available datasets. Go to the following link to learn more about the datasets type and their parameters : [https://vires.services/hapi/](https://vires.services/hapi/)
+
+
+|               Dataset Name              |
+|:---------------------------------------:|
+|              SW_MODx_SC_1B              |
+|              SW_MAGx_LR_1B              |
+|              SW_MAGx_HR_1B              |
+|                  CS_MAG                 |
+|               GRACE_x_MAG               |
+|               GFx_FGM_ACAL              |
+|               GO_MAG_ACAL               |
+|              GO_MAG_ACAL_ML             |
+|              SW_EFIx_LP_1B              |
+|              SW_EFIxIDM_2_              |
+|              SW_EFIxTIE_2_              |
+|              SW_EFIx_TCTyy              |
+|              SW_EEFxTMS_2F              |
+|              SW_IBIxTMS_2F              |
+|              SW_FACxTMS_2F              |
+|              SW_TECxTMS_2F              |
+|              SW_IPDxIRR_2F              |
+|              SW_AEJxLPL_2F              |
+|          SW_AEJxLPL_2F:Quality          |
+|              SW_AEJxPBL_2F              |
+|              SW_AEJxLPS_2F              |
+|          SW_AEJxLPS_2F:Quality          |
+|              SW_AEJxPBS_2F              |
+| SW_AEJxPBS_2F:GroundMagneticDisturbance |
+|              SW_AOBxFAC_2F              |
+|              SW_MITx_LP_2F              |
+|             SW_MITx_LP_2F:ID            |
+|              SW_MITxTEC_2F              |
+|             SW_MITxTEC_2F:ID            |
+|              SW_PPIxFAC_2F              |
+|             SW_PPIxFAC_2F:ID            |
+
