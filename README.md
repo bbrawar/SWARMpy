@@ -85,3 +85,12 @@ This section lists the names of available datasets. Go to the following link to 
 |              SW_PPIxFAC_2F              |
 |             SW_PPIxFAC_2F:ID            |
 
+
+# Other tool 
+To download swarm EFI data between a time range.  https://github.com/bbrawar/SWARM/blob/main/swarm_data_downloader.py
+
+
+This script is a tool to download SWARM data in bulk between a time range. 
+
+(Note: This script, by far, can download the data if the data file is complete, i.e. between time 000000 and 235959. In other cases, download the file manually.)
+
