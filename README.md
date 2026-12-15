@@ -33,3 +33,13 @@ load_cdf example.CDF --output_type pandas
 ```
 --->
 
+
+## Imported repositories
+
+These repositories were imported with their full git history into `imported/<name>/`, as a first step towards one package. Their code is unchanged and not yet wired into this package. The original repositories still exist and were not changed or archived.
+
+| Folder | Source repository | Imported at |
+| --- | --- | --- |
+| [imported/SWARM](imported/SWARM) | [bbrawar/SWARM](https://github.com/bbrawar/SWARM) | `b29d8d99` |
+
+The previous `main` is kept on the `old` branch.
